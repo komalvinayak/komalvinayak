@@ -1,6 +1,6 @@
 # Hi there! I'm Komal Rani 👋  
 
-**Business Analyst | Data Analyst | Power BI & Python Enthusiast | Educator | Curriculum Developer**  
+**Business Analyst | Data Analyst | Power BI & Python Enthusiast | Curriculum Developer**  
 
 Detail-oriented **BCA student (Data Analytics)** currently pursuing an **MBA in Business Analytics**.  
 Proficient in **Python, SQL, and Power BI**, with experience in data visualization, dashboard development, and database management.  
@@ -27,7 +27,6 @@ Passionate about applying analytical and storytelling skills in real-world busin
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> 
 <img src="https://img.shields.io/badge/MS_Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white"/>  
 
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/> 
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/> 
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>  
 
@@ -40,8 +39,9 @@ Passionate about applying analytical and storytelling skills in real-world busin
 ---
 
 ## 🏆 Achievements  
-
-- **1st Place in Web Designing Competition** (University Level)  
+- **1st Rank in Shark Tank Competition at Business Fest** (University Level)  
+- **1st Place in Web Designing Competition** (University Level)
+- Maintained **9.0 SGPA** in MBA  
 - Maintained **9.0 SGPA** in BCA  
 
 
